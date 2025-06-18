@@ -6,7 +6,7 @@ This guide covers how to use all current Marrow Painter tools.
 
 [How to use painter mode](PainterMode)
 
-[The rotation tool]("The rotation tool")
+[The rotation tool](RotationTool)
 
 [Set creation](Sets)
 
