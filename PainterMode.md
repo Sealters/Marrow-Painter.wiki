@@ -24,4 +24,4 @@ However this does not update when a new cratespawner is added. If you want to ma
 
 ---
 
-[Back to the other guides](Home.md)
+[Back to the other guides](Home)
