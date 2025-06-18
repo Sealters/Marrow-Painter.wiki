@@ -12,4 +12,4 @@ The rotation tool allows for random rotation of all selected objects independent
 
 ---
 
-[Back to the other guides](Home.md)
+[Back to the other guides](Home)
