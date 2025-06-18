@@ -4,11 +4,11 @@ This guide covers how to use all current Marrow Painter tools.
 
 ## Guides
 
-[How to use painter mode](PainterMode.md)
+[How to use painter mode](PainterMode)
 
-[The rotation tool](RotationTool.md)
+[The rotation tool](The rotation tool)
 
-[Set creation](Sets.md)
+[Set creation](Sets)
 
 ## Installation
 
