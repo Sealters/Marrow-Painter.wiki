@@ -24,4 +24,4 @@ If the folder doesn't exist it will be automatically created on saving your firs
 
 ---
 
-[Back to the other guides](Home.md)
+[Back to the other guides](Home)
